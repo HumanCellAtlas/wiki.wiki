@@ -2,7 +2,7 @@ Welcome to the HCA Data Coordination Platform wiki!
 
 ## Google Drive
 
-Email one of the team members for access to the [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k).
+Project documents are available at [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k). Email one of the team members for write access.
 
 ## Functional Specs
 
