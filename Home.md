@@ -27,7 +27,7 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 
 ## Weekly Meetings
 
-* Ingestion service weekly meeting: Monday 8amPDT/11amEDT/4pmBST/5pmCEST or 12pmPDT/3pmEDT/8pmBST/9pmCEST, alternating weeks
-* Secondary analysis weekly meeting: Wednesday 9amPDT/12pmEDT/5pmBST/6pmCEST
-* Data store analysis weekly meeting: Friday 8amPDT/11amEDT/4pmBST/5pmCEST
+* Ingestion Service weekly meeting: Monday 8amPDT/11amEDT/4pmBST/5pmCEST or 12pmPDT/3pmEDT/8pmBST/9pmCEST, alternating weeks
+* Secondary Analysis weekly meeting: Wednesday 9amPDT/12pmEDT/5pmBST/6pmCEST
+* Data Store weekly meeting: Friday 8amPDT/11amEDT/4pmBST/5pmCEST
 * Post a message on Slack to request an invite.
