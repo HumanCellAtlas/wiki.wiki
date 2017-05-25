@@ -12,7 +12,7 @@ This data coordination platform will provide ingestion services for submission o
 
 ## Google Drive
 
-Project documents are available at [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k). Post a message on Slack to request an invite.
+Project documents are available at [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k). Post a message on Slack to request write access.
 
 ## Functional Specs
 
