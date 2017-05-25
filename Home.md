@@ -5,8 +5,7 @@ The Human Cell Atlas will be organizing and standardizing terabytes of data for 
 This data coordination platform will provide ingestion services for submission of data; synchronized data storage across multiple clouds; standardized secondary analysis pipelines; and portals for data access, tertiary analysis, and visualization
 
 ## Getting Started
-* Join Slack (humancellatlas.slack.com). Email hca@humancellatlas.org to request an invitation.
-** Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #secondary analysis
+* Join Slack (humancellatlas.slack.com). Email hca@humancellatlas.org to request an invitation. Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #secondary analysis
 * Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit)
 * Read the functional specifications linked in Google Drive and listed below.
 * Join our weekly calls. Post a message on Slack to request an invite.
@@ -31,4 +30,4 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 * Ingestion service weekly meeting: Monday 8amPDT/11amEDT/4pmBST/5pmCEST or 12pmPDT/3pmEDT/8pmBST/9pmCEST, alternating weeks
 * Secondary analysis weekly meeting: Wednesday 9amPDT/12pmEDT/5pmBST/6pmCEST
 * Data store analysis weekly meeting: Friday 8amPDT/11amEDT/4pmBST/5pmCEST
-Post a message on Slack to request an invite.
+* Post a message on Slack to request an invite.
