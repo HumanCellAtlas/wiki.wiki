@@ -5,7 +5,7 @@ The Human Cell Atlas will be organizing and standardizing terabytes of data for 
 As currently conceived, this data coordination platform will provide four key components: ingestion services for submission of data; synchronized data storage across multiple clouds; standardized secondary analysis pipelines; and portals for data access, tertiary analysis, and visualization.
 
 ## Getting Started
-* **Join Slack** (https://humancellatlas.slack.com). Go to [this page](http://join-hca-slack.herokuapp.com/) to obtain an invitation. Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #secondary analysis
+* **Join Slack** (https://humancellatlas.slack.com). Go to [this page](http://join-slack.humancellatlas.org/) to obtain an invitation. Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #secondary analysis
 * Read the **[DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit)**
 * Read the **functional specifications** linked in Google Drive and listed below.
 * Join our **weekly calls**. Post a message on Slack to request an invite.
@@ -23,7 +23,7 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 
 ## Slack Chat
 
-* https://humancellatlas.slack.com - Go to [this page](http://join-hca-slack.herokuapp.com/) for access to Slack.
+* https://humancellatlas.slack.com - Go to [this page](http://join-slack.humancellatlas.org/) for access to Slack.
 
 ## Weekly Meetings
 
