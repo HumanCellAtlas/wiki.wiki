@@ -21,10 +21,6 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 * [Data Storage System Index and Event Notification Functional Spec and Use Cases v0.1.0](https://docs.google.com/document/d/1-NeZ8zdhOau2IAQRuClYcYnA7CRYkDnW0VpxIgS-t9c/edit)
 * [Secondary Analysis Design Document - inprogress](https://docs.google.com/document/d/1_VgySxINPbUsI0w-Gr4fV4DrHRSwdbCMf7b5sCB18uQ/edit#)
 
-## Slack Chat
-
-* https://humancellatlas.slack.com - Go to [this page](http://join-slack.humancellatlas.org/) for access to Slack.
-
 ## Weekly Meetings
 
 * **Ingestion Service weekly meeting:** Monday 8amPDT/11amEDT/4pmBST/5pmCEST or 12pmPDT/3pmEDT/8pmBST/9pmCEST, alternating weeks
