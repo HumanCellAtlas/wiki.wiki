@@ -8,6 +8,7 @@ As currently conceived, this data coordination platform will provide four key co
 * [**Join Slack** http://join-slack.humancellatlas.org/](http://join-slack.humancellatlas.org) to obtain an invitation for https://humancellatlas.slack.com.  
 Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #secondary analysis
 * Read the **[DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit)**
+* Read our [Engineering Onboarding Documentation](https://github.com/HumanCellAtlas/wiki/wiki/Engineering-Onboarding)
 * Read the **functional specifications** linked in Google Drive and listed below.
 * Join our **weekly calls**. Post a message on Slack to request an invite.
 
