@@ -1,6 +1,6 @@
 # Biology
 
-## Reading (HCA)
+## Reading
 * Read high-level overviews of the project from [MIT Technology Review](https://www.technologyreview.com/s/603499/10-breakthrough-technologies-2017-the-cell-atlas/) and Nature [[0](https://www.nature.com/news/how-to-build-a-human-cell-atlas-1.22239), [1](https://www.nature.com/news/the-human-cell-atlas-from-vision-to-reality-1.22854)].
 * Read the [HCA Whitepaper](https://www.humancellatlas.org/files/HCA_WhitePaper_18Oct2017.pdf), which has good background on the project, its leadership, its strategy, its challenges, and the parts of the body that will be indexed there. Make sure to ask for and read a recent revision of the DCP overview section at the end.
 
