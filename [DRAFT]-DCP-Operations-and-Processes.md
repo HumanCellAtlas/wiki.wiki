@@ -1,3 +1,28 @@
+## Introduction
+
+This document describes the processes and systems that are in place to support the operation of DCP services.  The information contained herein is designed to answer the following questions about operations:
+
+ * What do we mean by "up and running"?
+ * How do we find out when when things go wrong?
+ * How do we deploy new changes to resolve discovered issues? 
+
+Let us address each of these questions in turn:
+
+*What do we mean by "up and running"?*
+
+Service Level Objects (SLOs) for the systems should be created and measured so that we can determine if the systems is performing as expected.
+
+*How do we find out when when things go wrong?*
+
+There are several mechanisms through which we can find out our system is not operating as expected.
+Firstly, we should be monitoring the system ourselves, collecting metrics on its operation and raising alarms when these metrics fall outside of expected ranges.  Second, we should collect feedback from our users.  A support system is required and a process to triage support issues and feed them to the correct engineers to address them.
+
+*How do we deploy new changes to resolve discovered issues?*
+
+When engineers have resolved issues or improved the system, we need a robust procedure to deploy these new changing to the production system.
+
+The following sections expand on the above topics.
+
 ## Support Path
 
 ## Escalation Tree
