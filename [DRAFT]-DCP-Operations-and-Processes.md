@@ -24,7 +24,7 @@ When engineers have resolved issues or improved the system, we need a robust pro
 The following sections expand on the above topics.
 
 ## Support Path
-The ZenDesk escalation document is [here](https://docs.google.com/document/d/1aRmjj_cWdb_7boSmNucOX0rm0wszYf7Fn9FOMaXev6M/edit#heading=h.kcfh6rbnp548).
+Support is provided through Zendesk. Our Zendesk process is documented in the [HCA DCP Helpdesk Proposal](https://docs.google.com/document/d/1aRmjj_cWdb_7boSmNucOX0rm0wszYf7Fn9FOMaXev6M/edit#heading=h.kcfh6rbnp548).
 
 ## Escalation Tree
 
