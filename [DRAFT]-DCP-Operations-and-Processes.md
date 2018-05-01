@@ -28,6 +28,11 @@ Support is provided through Zendesk. Our Zendesk process is documented in the [H
 
 ## Escalation Tree
 
+TODO
+* Who triages issues?
+* How do they decide where issues should be escalated to?
+* How fast should the response be?
+
 ## Observability
 
 ### Metrics
