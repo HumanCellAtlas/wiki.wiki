@@ -1,26 +1,33 @@
 # Biology
 
-## Reading
 * Read high-level overviews of the project from [MIT Technology Review](https://www.technologyreview.com/s/603499/10-breakthrough-technologies-2017-the-cell-atlas/) and Nature [[0](https://www.nature.com/news/how-to-build-a-human-cell-atlas-1.22239), [1](https://www.nature.com/news/the-human-cell-atlas-from-vision-to-reality-1.22854)].
 * Read the [HCA Whitepaper](https://www.humancellatlas.org/files/HCA_WhitePaper_18Oct2017.pdf), which has good background on the project, its leadership, its strategy, its challenges, and the parts of the body that will be indexed there. Make sure to ask for and read a recent revision of the DCP overview section at the end.
 
 # Development practices
-## Setup checklist
-### General info
+
+## Reading
 * Read the [DCP Glossary](https://docs.google.com/document/d/1DmSoUxfblKMZTb7fkI7mQ0a4dHHXpTTNJ4Ho7Fm9hDY/edit#heading=h.3h18f3unlez7) to be familiarized with common terms.
 * Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit) to see an overview DCP's architecture.
 * Check out the [DCP organizational website](https://sites.google.com/broadinstitute.org/hca-dcp-org/home) for an organization of important documents and information.
-### Permissions and development environment
-* Enable two factor authentication on your Github account.
 
-### Deployment
+## Deployment
 * Read the AWS serverless python framework [Chalice](https://github.com/aws/chalice)
 * Try out Andrey's [Aegea](https://github.com/kislyuk/aegea) project for working with AWS
 * Familiarize yourself with our [Travis CI Console](https://travis-ci.org/HumanCellAtlas/)
 
-## Operations
+# Operations
+
+For more on operations and processes refer to the [DCP Operations and Processes](https://github.com/HumanCellAtlas/wiki/wiki/%5BDRAFT%5D-DCP-Operations-and-Processes) page. Included below are fundamentals for DCP operators.
 
 # Infosec
+
+## Developing defensively & Secrets Management
+* Familiarize yourself with the [OWASP Top10](https://www.owasp.org/index.php/Top_10-2017_Top_10) and know the strategies for avoiding exposing these vulnerabilities
+* Best practice is to store secrets in [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
+
+## Permissions
+* Enable two factor authentication on your Github account
+
 # AWS
 
 ## Reading and learning checklist
@@ -28,6 +35,3 @@
 * [Step Functions](https://aws.amazon.com/step-functions/) documentation
 * Familiarize yourself with the [Cost Explorer](https://console.aws.amazon.com/cost-reports/home).
 * Familiarize yourself with the [CloudWatch Management Console](https://console.aws.amazon.com/cloudwatch/home).
-
-# Python
-# JS/HTML/CSS/React
