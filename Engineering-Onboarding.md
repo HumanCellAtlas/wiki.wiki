@@ -13,6 +13,7 @@
 
 ## Deployment
 * Read the AWS serverless python framework [Chalice](https://github.com/aws/chalice)
+* Try out [Terraform for AWS](https://www.terraform.io/docs/providers/aws/) ([tutorial here](https://www.terraform.io/intro/index.html))
 * Try out Andrey's [Aegea](https://github.com/kislyuk/aegea) project for working with AWS
 * Familiarize yourself with our [Travis CI Console](https://travis-ci.org/HumanCellAtlas/)
 
