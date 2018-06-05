@@ -59,7 +59,7 @@ Alarms are provided by CloudWatch Alarms. They are propagated to the Human Cell 
 ## Service Level Objectives (SLOs)
 
 Since DCP is in a pilot phase, development is focused on fulfilling readiness requirements before putting in firm SLOs
-* There is a draft [production readiness checklist and SLOs](https://docs.google.com/document/d/1lhi0A7Bi6jTSAECrGuN4s4V3clkZXNtuNGsyTxvlzYM/edit?usp=sharing) document
+* There is a draft [production readiness checklist and SLOs](https://docs.google.com/document/d/1u7Xr4ibG4XympmVvIdYNxBkb2np1CMNy5X-rqHMq14Q/edit#heading=h.21etlupe79pl) document
 
 ## Release Process
 
