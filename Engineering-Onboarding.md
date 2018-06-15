@@ -33,7 +33,7 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 # AWS
 
 ## Reading and learning checklist
-* [Lambda](https://aws.amazon.com/lambda/) documentation
+* [Lambda](https://aws.amazon.com/lambda/) documentation; pay special attention to the [best practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) and [gotchas](https://theburningmonk.com/2018/01/im-afraid-youre-thinking-about-aws-lambda-cold-starts-all-wrong/)
 * [Step Functions](https://aws.amazon.com/step-functions/) documentation
 * Familiarize yourself with the [Cost Explorer](https://console.aws.amazon.com/cost-reports/home).
 * Familiarize yourself with the [CloudWatch Management Console](https://console.aws.amazon.com/cloudwatch/home).
