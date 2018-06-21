@@ -24,10 +24,12 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 # Infosec
 
 * The living [HCA InfoSec training presentation](https://docs.google.com/presentation/d/1RwPSSVNh3uGw5yWl6BDDZiH17V1ov7IHmGv0B0GgM4s/edit)
+
+## Developing defensively
+* Familiarize yourself with the [OWASP Top10](https://www.owasp.org/index.php/Top_10-2017_Top_10) and know the strategies for avoiding exposing these vulnerabilities
 * PagerDuty's [InfoSec training presentation](https://sudo.pagerduty.com/for_engineers/) (goes into more detail on common exploits to defend against)
 
-## Developing defensively & Secrets Management
-* Familiarize yourself with the [OWASP Top10](https://www.owasp.org/index.php/Top_10-2017_Top_10) and know the strategies for avoiding exposing these vulnerabilities
+## Secrets Management
 * Best practice is to store secrets in [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
 
 ## Permissions
