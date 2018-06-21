@@ -23,7 +23,7 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 
 # Infosec
 
-* [InfoSec Training Slide Deck](https://docs.google.com/presentation/d/1RwPSSVNh3uGw5yWl6BDDZiH17V1ov7IHmGv0B0GgM4s/edit)
+* The living [InfoSec training presentation](https://docs.google.com/presentation/d/1RwPSSVNh3uGw5yWl6BDDZiH17V1ov7IHmGv0B0GgM4s/edit)
 
 ## Developing defensively & Secrets Management
 * Familiarize yourself with the [OWASP Top10](https://www.owasp.org/index.php/Top_10-2017_Top_10) and know the strategies for avoiding exposing these vulnerabilities
