@@ -15,7 +15,7 @@ Major systems and their repositories are listed below by functional area.
 ## Ingest
 * [ingest-staging-manager](https://github.com/HumanCellAtlas/ingest-staging-manager): Interaction between upload and ingest
 * [ingest-validator](https://github.com/HumanCellAtlas/ingest-validator): Interaction between upload and ingest
-* [ingest-exporter](https://github.com/HumanCellAtlas/ingest-exporter): Interaction between ingest and blue box
+* [ingest-exporter](https://github.com/HumanCellAtlas/ingest-exporter): Interaction between ingest and the data store
 * [ingest-core](https://github.com/HumanCellAtlas/ingest-core): API
 * [ingest-kube-deployment](https://github.com/HumanCellAtlas/ingest-kube-deployment): Kubernetes Deployment
 * [metadata-schema](https://github.com/HumanCellAtlas/metadata-schema): Metadata schema
