@@ -8,6 +8,33 @@ Broad's [HCA DCP Org. Google Site](https://sites.google.com/broadinstitute.org/h
 * Read the [HCA Whitepaper](https://www.humancellatlas.org/files/HCA_WhitePaper_18Oct2017.pdf), which has good background on the project, its leadership, its strategy, its challenges, and the parts of the body that will be indexed there. Make sure to ask for and read a recent revision of the DCP overview section at the end.
 * Read [Sarah Teichmann's review of Single Cell RNA-seq](https://pdfs.semanticscholar.org/2542/9d073fa94f74f51346e143a4adb6b9da7f04.pdf) (Optional)
 
+# Data Coordination Platform Component Overview
+
+Major systems and their repositories are listed below by functional area.
+
+## Ingest
+* [ingest-staging-manager](https://github.com/HumanCellAtlas/ingest-staging-manager): Interaction between upload and ingest
+* [ingest-validator](https://github.com/HumanCellAtlas/ingest-validator): Interaction between upload and ingest
+* [ingest-exporter](https://github.com/HumanCellAtlas/ingest-exporter): Interaction between ingest and blue box
+* [ingest-core](https://github.com/HumanCellAtlas/ingest-core): API
+* [ingest-kube-deployment](https://github.com/HumanCellAtlas/ingest-kube-deployment): Kubernetes Deployment
+* [metadata-schema](https://github.com/HumanCellAtlas/metadata-schema): Metadata schema
+
+## Upload
+* [upload-service](https://github.com/HumanCellAtlas/upload-service): runs validation jobs on uploaded data and stores it in the data store
+
+## Data Store
+* [data-store](https://github.com/HumanCellAtlas/data-store): Storage and replication of data and metadata; query for metadata
+
+## Analysis
+* [lira](https://github.com/HumanCellAtlas/lira): Listens to storage service notifications and launches workflows
+* [skylab](https://github.com/HumanCellAtlas/skylab): Analysis pipelines
+* [skylab-analysis](https://github.com/HumanCellAtlas/skylab-analysis): Analysis and benchmarking reports for Skylab pipelines
+* [pipeline-tools](https://github.com/HumanCellAtlas/pipeline-tools): DCP adapter pipelines and associated tools
+* [sctools](https://github.com/HumanCellAtlas/sctools): Tools for single cell data analysis
+* [cromwell-tools](https://github.com/broadinstitute/cromwell-tools): Tools for working with the Cromwell workflow engine
+* [secondary-analysis](https://github.com/HumanCellAtlas/secondary-analysis): integration test scripts and other automation related to the Secondary Analysis Service
+
 # Development practices
 
 ## Reading
