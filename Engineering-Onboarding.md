@@ -10,7 +10,9 @@ Broad's [HCA DCP Org. Google Site](https://sites.google.com/broadinstitute.org/h
 
 # Data Coordination Platform Component Overview
 
-Major systems and their repositories are listed below by functional area.
+Major systems and their repositories are listed in the following subsections by functional area.
+
+Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit) to see an overview DCP's architecture.
 
 ## Ingest
 * [ingest-staging-manager](https://github.com/HumanCellAtlas/ingest-staging-manager): Interaction between upload and ingest
@@ -37,13 +39,13 @@ Major systems and their repositories are listed below by functional area.
 
 # Development practices
 
-## Reading
+## Context
 * Read the [DCP Glossary](https://docs.google.com/document/d/1DmSoUxfblKMZTb7fkI7mQ0a4dHHXpTTNJ4Ho7Fm9hDY/edit#heading=h.3h18f3unlez7) to be familiarized with common terms.
-* Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit) to see an overview DCP's architecture.
 * Check out the [DCP organizational website](https://sites.google.com/broadinstitute.org/hca-dcp-org/home) for an organization of important documents and information.
 
 ## Deployment
-* Read the AWS serverless python framework [Chalice](https://github.com/aws/chalice)
+* [Software Release SOP](https://docs.google.com/document/d/1HbSWuIABaavaHpCwaO0peA_uwTW5wBCdRnYoz7ZVQuQ/edit)
+* AWS serverless python framework [Chalice](https://github.com/aws/chalice)
 * Try out [Terraform for AWS](https://www.terraform.io/docs/providers/aws/) ([tutorial here](https://www.terraform.io/intro/index.html))
 * Try out Andrey's [Aegea](https://github.com/kislyuk/aegea) project for working with AWS
 * Familiarize yourself with our [Travis CI Console](https://travis-ci.org/HumanCellAtlas/)
