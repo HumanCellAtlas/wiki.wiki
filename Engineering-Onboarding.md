@@ -41,6 +41,10 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 * [cromwell-tools](https://github.com/broadinstitute/cromwell-tools): Tools for working with the Cromwell workflow engine
 * [secondary-analysis](https://github.com/HumanCellAtlas/secondary-analysis): integration test scripts and other automation related to the Secondary Analysis Service
 
+## DCP-wide systems
+
+* [dcp](https://github.com/HumanCellAtlas/dcp) - integration tests and scale test
+
 # Development practices
 
 ## Context
