@@ -61,7 +61,7 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 
 # Operations
 
-For more on operations and processes refer to the [DCP Operations and Processes](https://github.com/HumanCellAtlas/wiki/wiki/%5BDRAFT%5D-DCP-Operations-and-Processes) page. Included below are fundamentals for DCP operators.
+For more on operations and processes refer to the [DCP Operations and Processes](https://github.com/HumanCellAtlas/wiki/wiki/DCP-Operations-and-Processes) page. Included below are fundamentals for DCP operators.
 
 # Infosec
 
