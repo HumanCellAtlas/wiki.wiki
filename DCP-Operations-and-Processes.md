@@ -33,7 +33,7 @@ The Escalation Tree answers the following questions.
 * How do they decide where issues should be escalated to?
 * How fast should the response be?
 
-Currently, triage is handled by a few product managers that are monitoring out Zendesk account. Data and metadata questions are routed to data wrangler and metadata teams. Technical issues are routed to the PM and EM of each DCP component.
+Currently, triage is handled by a few product managers that are monitoring our Zendesk account. Data and metadata questions are routed to data wrangler and metadata teams. Technical issues are routed to the PM and EM of each DCP component.
 
 As the volume of support queries increases, we will need to rotate designated people to respond to support queries. There is a proposal for how the escalation tree will work in the future in the [HCA DCP Helpdesk Proposal](https://docs.google.com/document/d/1aRmjj_cWdb_7boSmNucOX0rm0wszYf7Fn9FOMaXev6M/edit#heading=h.kcfh6rbnp548).
 
