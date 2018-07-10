@@ -44,6 +44,7 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 ## DCP-wide systems
 
 * [dcp](https://github.com/HumanCellAtlas/dcp) - integration tests and scale test
+* [logs](https://github.com/HumanCellAtlas/logs) - the logs!
 
 # Development practices
 
