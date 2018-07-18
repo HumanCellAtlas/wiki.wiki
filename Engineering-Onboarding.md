@@ -59,6 +59,30 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 * Try out Andrey's [Aegea](https://github.com/kislyuk/aegea) project for working with AWS
 * Familiarize yourself with our [Travis CI Console](https://travis-ci.org/HumanCellAtlas/)
 
+## Observability
+
+### Log indexing
+To enable you to quickly search through application logs and debug issues, we maintain 30 days of log data in an ElasticSearch cluster.
+
+Logging clusters are divided by environment boundaries.
+
+* https://logs.dev.data.humancellatlas.org/_plugin/kibana - logs in the development account, covers dev, integration, and staging DCP deployments
+* https://logs.dev.data.humancellatlas.org/_plugin/kibana - logs in the prod account, covers the prod DCP deployment
+
+### Metrics
+The components in DCP generate metrics from heterogeneous metrics systems some of which are listed below.
+
+* ElasticSearch Clusters
+* AWS CloudWatch Metrics
+* GCP Monitoring
+
+In order to be able to present metrics from these different metrics systems side by side, we use the [Grafana](https://grafana.com/) metrics presentation layer.
+
+Grafana deployments are divided by environment boundaries.
+
+* https://metrics.dev.data.humancellatlas.org/ - consolidates metrics from our development accounts; spanning dev, integration, and staging environments
+* https://metrics.data.humancellatlas.org/ - consolidates metrics from our production accounts and production environment
+
 # Operations
 
 For more on operations and processes refer to the [DCP Operations and Processes](https://github.com/HumanCellAtlas/wiki/wiki/DCP-Operations-and-Processes) page. Included below are fundamentals for DCP operators.
