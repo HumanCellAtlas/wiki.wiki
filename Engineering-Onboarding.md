@@ -33,7 +33,8 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 * [data-store](https://github.com/HumanCellAtlas/data-store): Storage and replication of data and metadata; query for metadata
 
 ## Analysis
-* [lira](https://github.com/HumanCellAtlas/lira): Listens to storage service notifications and launches workflows
+* [lira](https://github.com/HumanCellAtlas/lira): Listens to storage service notifications and submits workflows to the Cromwell execution engine
+* [falcon](https://github.com/HumanCellAtlas/falcon): Manages queued workflows in the Cromwell and launches them.
 * [skylab](https://github.com/HumanCellAtlas/skylab): Analysis pipelines
 * [skylab-analysis](https://github.com/HumanCellAtlas/skylab-analysis): Analysis and benchmarking reports for Skylab pipelines
 * [pipeline-tools](https://github.com/HumanCellAtlas/pipeline-tools): DCP adapter pipelines and associated tools
