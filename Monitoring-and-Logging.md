@@ -7,9 +7,8 @@ DCP is a distributed system. To understand if anything is broken and why it is b
 * Metrics
 * Alerting sytems
 * Dashboards
-* Log aggregation\*
 
-\*Included under the broader umbrella of "[Observability](https://medium.com/@copyconstruct/monitoring-and-observability-8417d1952e1c)".
+Further we require a centralized logging system to tell the story of requests as the flow through the system, across application boundaries.
 
 # Systems by purpose
 
