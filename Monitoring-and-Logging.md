@@ -14,7 +14,7 @@ DCP is a distributed system. To understand if anything is broken and why it is b
 # Systems by purpose
 
 ## Configuration of monitoring
-Configuration and deployment strategies for configuration live in [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring). This includes the following:
+Configuration and deployment strategies for configuration live in the [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring) repository. This includes the following:
 * [Health checks](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks-types.html)
 * [Alerts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
 * [Log-based metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringPolicyExamples.html)
