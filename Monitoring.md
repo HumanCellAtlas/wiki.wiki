@@ -1,4 +1,4 @@
-# Purpose
+# Document Purpose
 
 This document summarizes DCP's monitoring systems.
 
@@ -16,10 +16,10 @@ Under the broader umbrella of "[Observability](https://medium.com/@copyconstruct
 
 ## Configuration of monitoring
 Configuration and deployment strategies for configuration live in [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring). This includes the following:
-* Health checks
-* Alerts
+* [Health checks](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks-types.html)
+* [Alerts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
 * [Log-based metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringPolicyExamples.html)
-* Dashboard templating for Grafana
+* [Dashboard templating for Grafana](https://grafana.com/)
 
 ## Dashboarding (and general plotting)
 Dashboarding is provided via two deployments of [Grafana](https://grafana.com/)
@@ -30,4 +30,21 @@ The grafana deployment code lives in the [metrics](https://github.com/HumanCellA
 
 ## Log Aggregation
 
-All application logs are set to [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html)
+All application logs are set to [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html). You can access these logs in the following ways.
+
+* [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html) - Archival storage of the data. Search is slow, but most log entries go back 90 days. Switch AWS accounts for different deployment environments.
+    * [AWS account with profile `hca` CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
+    * [AWS account with profile `hca-prod`  CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) `hca-prod` - contains the logs for the `prod` deployment environment
+    * Note that you must set the account yourself
+* [ElasticSearch Kibana Interface](https://www.elastic.co/products/kibana) - ElasticSearch indexes 30 days of logs from CloudWatch Logs to enable querying
+    * [`hca` AWS Account ElasticSearch Kibana](https://logs.dev.data.humancellatlas.org/_plugin/kibana) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
+    * [`hca-prod` AWS Account ElasticSearch Kibana](https://logs.data.humancellatlas.org/_plugin/kibana) - contains the logs for the `prod` deployment environment
+
+## Public build and application statuses
+
+To indicate the status of builds and application to the public there is the [status-api](https://github.com/HumanCellAtlas/status-api).
+
+* [https://status.dev.data.humancellatlas.org/](https://status.dev.data.humancellatlas.org/) - returns build and application statuses in the `dev`, `integration`, and `staging` deployment environments
+* [https://status.data.humancellatlas.org/](https://status.data.humancellatlas.org/) - returns build and application statuses in the `prod` deployment environment
+
+An example is below: `https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg` renders as ![](https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg).
