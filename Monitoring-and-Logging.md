@@ -21,13 +21,23 @@ Configuration and deployment strategies for configuration live in [`dcp-monitori
 * [Alerts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
 * [Log-based metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringPolicyExamples.html)
 * [Dashboard templating for Grafana](https://grafana.com/)
+* [Data sources](http://docs.grafana.org/features/datasources/) for Grafana dashboards
 
 ## Dashboarding (and general plotting)
 Dashboarding is provided via two deployments of [Grafana](https://grafana.com/)
 * [https://metrics.dev.data.humancellatlas.org/](https://metrics.dev.data.humancellatlas.org/) covers the `dev`, `integration`, and `staging` deployment environments
 * [https://metrics.data.humancellatlas.org/](https://metrics.data.humancellatlas.org/) covers the `prod` deployment environment
 
-The grafana deployment code lives in the [metrics](https://github.com/HumanCellAtlas/metrics) repo.
+The Grafana deployment code lives in the [metrics](https://github.com/HumanCellAtlas/metrics) repo.
+
+Grafana can pull metrics from all time series data sources in DCP. Some examples include those below.
+
+* [CloudWatch Metrics](http://docs.grafana.org/features/datasources/)
+* [ElasticSearch](https://www.elastic.co/)
+* [Google Cloud Platform Stackdriver Monitoring](https://cloud.google.com/monitoring/)
+* [Postgres](http://docs.grafana.org/features/datasources/postgres/)
+
+All dashboards are configured in the [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring) repository.
 
 ## Log Aggregation
 
