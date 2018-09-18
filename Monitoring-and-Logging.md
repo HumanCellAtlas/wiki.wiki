@@ -1,6 +1,6 @@
 This document summarizes DCP's monitoring and logging systems.
 
-# What is a monitoring system and why do we need it?
+# Need
 
 DCP is a distributed system. To understand if anything is broken and why it is broken in a distributed system, a monitoring system is required. A monitoring system includes.
 
