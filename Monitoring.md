@@ -9,8 +9,9 @@ DCP is a distributed system. To understand if anything is broken and why it is b
 * Metrics
 * Alerting sytems
 * Dashboards
+* Log aggregation\*
 
-Under the broader umbrella of "[Observability](https://medium.com/@copyconstruct/monitoring-and-observability-8417d1952e1c)", log aggregation is also included in this list.
+\*Included under the broader umbrella of "[Observability](https://medium.com/@copyconstruct/monitoring-and-observability-8417d1952e1c)".
 
 # Systems by purpose
 
