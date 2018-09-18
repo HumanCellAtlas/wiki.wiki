@@ -8,7 +8,7 @@ DCP is a distributed system. To understand if anything is broken and why it is b
 * Alerting sytems
 * Dashboards
 
-Further we require a centralized logging system to tell the story of requests as the flow through the system, across application boundaries.
+Further, we require a centralized logging system to tell the story of requests as they flow through across application boundaries.
 
 # Systems by purpose
 
