@@ -41,8 +41,8 @@ All dashboards are configured in the [`dcp-monitoring`](https://github.com/Human
 All application logs are set to [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html). You can access these logs in the following ways.
 
 * [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html) - Archival storage of the data. Search is slow, but most log entries go back 90 days. Switch AWS accounts for different deployment environments.
-    * [AWS account with profile `hca` CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
-    * [AWS account with profile `hca-prod`  CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) `hca-prod` - contains the logs for the `prod` deployment environment
+    * AWS account with profile `hca` [CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
+    * AWS account with profile `hca-prod`  [CloudWatch Logs console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logs:) `hca-prod` - contains the logs for the `prod` deployment environment
     * Note that you must set the account yourself
 * [ElasticSearch Kibana Interface](https://www.elastic.co/products/kibana) - ElasticSearch indexes 30 days of logs from CloudWatch Logs to enable querying
     * [`hca` AWS Account ElasticSearch Kibana](https://logs.dev.data.humancellatlas.org/_plugin/kibana) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
