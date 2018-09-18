@@ -60,4 +60,7 @@ To indicate the status of builds and application to the public there is the [sta
 
 There is a [draft overview page](https://humancellatlas.github.io/) that summarizes all of the major builds and applications.
 
-An example is below: `https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg` renders as ![](https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg).
+| link | image |
+|------|-------|
+| `https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg` | ![](https://status.dev.data.humancellatlas.org/build/HumanCellAtlas/data-store/master.svg) |
+| `https://status.dev.data.humancellatlas.org/service/dss-health-check-dev.svg` | ![](https://status.dev.data.humancellatlas.org/service/dss-health-check-dev.svg) |
