@@ -1,6 +1,6 @@
 This document summarizes DCP's monitoring and logging systems.
 
-# Need
+## Need
 
 DCP is a distributed system. To understand if anything is broken and why it is broken in a distributed system, a monitoring system is required. A monitoring system includes.
 
@@ -10,9 +10,9 @@ DCP is a distributed system. To understand if anything is broken and why it is b
 
 Further, we require a centralized logging system to tell the story of requests as they flow through across application boundaries.
 
-# Systems by purpose
+## Systems by purpose
 
-## Configuration of monitoring
+### Configuration of monitoring
 Configuration and deployment strategies for configuration live in the [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring) repository. This includes the following:
 * [Health checks](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks-types.html)
 * [Alerts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
@@ -20,7 +20,7 @@ Configuration and deployment strategies for configuration live in the [`dcp-moni
 * [Dashboard templating for Grafana](https://grafana.com/)
 * [Data sources](http://docs.grafana.org/features/datasources/) for Grafana dashboards
 
-## Dashboarding (and general plotting)
+### Dashboarding (and general plotting)
 Dashboarding is provided via two deployments of [Grafana](https://grafana.com/)
 * [https://metrics.dev.data.humancellatlas.org/](https://metrics.dev.data.humancellatlas.org/) covers the `dev`, `integration`, and `staging` deployment environments
 * [https://metrics.data.humancellatlas.org/](https://metrics.data.humancellatlas.org/) covers the `prod` deployment environment
@@ -36,7 +36,7 @@ Grafana can pull metrics from all time series data sources in DCP. Some examples
 
 All dashboards are configured in the [`dcp-monitoring`](https://github.com/HumanCellAtlas/dcp-monitoring) repository.
 
-## Log Aggregation
+### Log Aggregation
 
 All application logs are set to [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html). You can access these logs in the following ways.
 
@@ -48,7 +48,7 @@ All application logs are set to [CloudWatch Logs](https://docs.aws.amazon.com/Am
     * [`hca` AWS Account ElasticSearch Kibana](https://logs.dev.data.humancellatlas.org/_plugin/kibana) - contains the logs for the `dev`, `integration`, and `staging` deployment environments
     * [`hca-prod` AWS Account ElasticSearch Kibana](https://logs.data.humancellatlas.org/_plugin/kibana) - contains the logs for the `prod` deployment environment
 
-## Public build and application statuses
+### Public build and application statuses
 
 To indicate the status of builds and application to the public there is the [status-api](https://github.com/HumanCellAtlas/status-api).
 
