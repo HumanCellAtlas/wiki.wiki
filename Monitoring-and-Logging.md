@@ -1,5 +1,3 @@
-# Document Purpose
-
 This document summarizes DCP's monitoring and logging systems.
 
 ## What is a monitoring system and why do we need it?
