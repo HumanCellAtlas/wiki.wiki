@@ -46,6 +46,7 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 
 * [dcp](https://github.com/HumanCellAtlas/dcp) - integration tests and scale test
 * [logs](https://github.com/HumanCellAtlas/logs) - the logs!
+* [hca-id](https://github.com/HumanCellAtlas/dcp-infra/tree/master/terraform/accounts/hca-id) - Cloud user management
 
 # Development practices
 
