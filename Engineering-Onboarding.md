@@ -94,6 +94,7 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 # Infosec
 
 * The living [HCA InfoSec training presentation](https://docs.google.com/presentation/d/1RwPSSVNh3uGw5yWl6BDDZiH17V1ov7IHmGv0B0GgM4s/edit)
+* Use https://github.com/awslabs/git-secrets when making commits.
 
 ## Developing defensively
 * PagerDuty's [InfoSec training presentation](https://sudo.pagerduty.com/for_engineers/) contains a good introduction to common exploits and strategies to defend against them
