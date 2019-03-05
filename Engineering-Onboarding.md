@@ -6,6 +6,10 @@ Broad's [HCA DCP Org. Google Site](https://sites.google.com/broadinstitute.org/h
 
 We maintain a [roster with bios](https://docs.google.com/document/d/1Gwrn2KgGGiEV37g0vhWnBrGLRvAPp-xXgq569R5WuPY/edit?usp=sharing) of people involved in HCA engineering efforts.
 
+## Calendar / Event
+
+Subscribe to [this .ical link](https://calendar.google.com/calendar/ical/broadinstitute.org_3k1lsin0pb4utgg8d87plnhcc8%40group.calendar.google.com/public/basic.ics) for the public HCA DCP calendar.
+
 # Biology
 
 * Read high-level overviews of the project from [MIT Technology Review](https://www.technologyreview.com/s/603499/10-breakthrough-technologies-2017-the-cell-atlas/) and Nature [[0](https://www.nature.com/news/how-to-build-a-human-cell-atlas-1.22239), [1](https://www.nature.com/news/the-human-cell-atlas-from-vision-to-reality-1.22854)].
