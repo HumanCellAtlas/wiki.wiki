@@ -22,7 +22,3 @@ Project documents are available at [Google Drive folder](https://drive.google.co
 * [Data Storage System Sync Functional Spec and Use Cases v0.1.0](https://docs.google.com/document/d/1FJV2-YamJaJogjMU2zhBTM53tBPrewsfS0B--qUW5TU/edit)
 * [Data Storage System Index and Event Notification Functional Spec and Use Cases v0.1.0](https://docs.google.com/document/d/1-NeZ8zdhOau2IAQRuClYcYnA7CRYkDnW0VpxIgS-t9c/edit)
 * [Secondary Analysis Design Document - inprogress](https://docs.google.com/document/d/1_VgySxINPbUsI0w-Gr4fV4DrHRSwdbCMf7b5sCB18uQ/edit#)
-
-## Weekly Meetings
-
-* The most up to date meetings are reflected on this [calendar](https://calendar.google.com/calendar?cid=YnJvYWRpbnN0aXR1dGUub3JnXzNrMWxzaW4wcGI0dXRnZzhkODdwbG5oY2M4QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
