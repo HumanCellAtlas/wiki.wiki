@@ -14,3 +14,9 @@ Each of the sub-components of the DCP also is associated with charter which desi
 ### DCP-Wide Design Documents
 * [DCP Help Desk](https://docs.google.com/document/d/1aRmjj_cWdb_7boSmNucOX0rm0wszYf7Fn9FOMaXev6M/edit#heading=h.kcfh6rbnp548)
 * [DCP Architecture V2](https://docs.google.com/document/d/1HpN82JeJi1bQPGWnm0tkqhrOiW_wHywXX0JO7Oeg2IY/edit#heading=h.pn8cd6i8iyek)
+
+### Component Wikis
+Each component is usually associated with a color though the HCA as a whole is moving towards not using the colors to discuss the component.
+
+* [Data Storage System (sometimes known as Blue Box)](https://github.com/HumanCellAtlas/data-store/wiki)
+* 
