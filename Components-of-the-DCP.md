@@ -19,4 +19,4 @@ Each of the sub-components of the DCP also is associated with charter which desi
 Each component is usually associated with a color though the HCA as a whole is moving towards not using the colors to discuss the component.
 
 * [Data Storage System (sometimes known as Blue Box)](https://github.com/HumanCellAtlas/data-store/wiki)
-* 
+* [Upload Service (sometimes known as Purple Box)](https://github.com/HumanCellAtlas/upload-service/wiki)
