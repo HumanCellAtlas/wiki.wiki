@@ -10,4 +10,4 @@ The following are links to presentations from each of the F2Fs that have occurre
 ### February 2019 (All)
 * [Meeting's High Level Google Drive](https://drive.google.com/drive/u/0/folders/1Vlh_wWiiqaBfuWLp9JQVLaMUezYk-1yT)
 * [Meeting Agenda](https://docs.google.com/document/d/1bqjrd-4_aAMXSJzXYJvEdLxWij5m4ZACnAx9suBFSz0/edit#)
-* [Breakout Meeting Materials)(https://drive.google.com/drive/u/0/folders/1KP9gKDg8DxspF7xg9odLujNtQtUaBDeS)
+* [Breakout Meeting Materials](https://drive.google.com/drive/u/0/folders/1KP9gKDg8DxspF7xg9odLujNtQtUaBDeS)
