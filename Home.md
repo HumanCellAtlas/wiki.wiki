@@ -10,7 +10,7 @@ Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #seco
 * Read the [DCP Architecture and Data Flow Overview](https://docs.google.com/document/d/1-9k9tcuIc4aTuxIo-KAT34R_OSca0j9_3LDNJwqksBQ/edit) (higher level) and/or **[DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit)** (more detailed).
 * Read our [Engineering Onboarding Documentation](https://github.com/HumanCellAtlas/wiki/wiki/Engineering-Onboarding)
 * Read the **functional specifications** linked in Google Drive and listed below.
-* Join our **weekly calls**. Post a message on Slack to request an invite.
+* Join our **weekly calls**. Post a message on Slack to request an invite and check out the [Meetings and Meetups page](https://github.com/HumanCellAtlas/wiki/wiki/Meetings-and-Meet-Ups) to access the DCP meeting calendar.
 
 ## Google Drive
 
