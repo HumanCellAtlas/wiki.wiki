@@ -12,7 +12,7 @@ Helpful channels to join: #general, #dcp, #ingestion-service, #data-store, #seco
 * Read the **functional specifications** linked in Google Drive and listed below.
 * Join our **weekly calls**. Post a message on Slack to request an invite and check out the [Meetings and Meetups page](https://github.com/HumanCellAtlas/wiki/wiki/Meetings-and-Meet-Ups) to access the DCP meeting calendar.
 
-## Google Drive
+## HCA Google Drive
 
 Project documents are available at [Google Drive folder](https://drive.google.com/drive/folders/0B-_4IWxXwazQaEh1SnhOOHV4S0k). Post a message on Slack to request write access.
 
