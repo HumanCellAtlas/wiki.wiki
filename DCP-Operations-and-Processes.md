@@ -23,6 +23,9 @@ When engineers have resolved issues or improved the system, we need a robust pro
 
 The following sections expand on the above topics.
 
+## Gitlab Wiki for Operations
+The primary wiki used today related to all of DCP Ops including developer resources, runbooks, security, on-boarding and off-boarding is located in the Gitlab Wiki [here](https://allspark.dev.data.humancellatlas.org/dcp-ops/docs/wikis/home). 
+
 ## Support Path
 Support is provided to queries written to [data-help@humancellatlas.org](mailto:data-help@humancellatlas.org). The support center is managed with Zendesk.
 
