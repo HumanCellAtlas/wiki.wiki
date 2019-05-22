@@ -21,3 +21,4 @@ Each component is usually associated with a color though the HCA as a whole is m
 * [Data Storage System (sometimes known as Blue Box)](https://github.com/HumanCellAtlas/data-store/wiki)
   * Recent (2019) DSS Architecture [Presentation ](https://docs.google.com/presentation/d/1goMV-1Ux1zuC0fvmvwByLc_pkyg9XtebmW69ANu5J74/edit#slide=id.p)
 * [Upload Service (sometimes known as Purple Box)](https://github.com/HumanCellAtlas/upload-service/wiki)
+* [Matrix Service](https://github.com/HumanCellAtlas/matrix-service)
