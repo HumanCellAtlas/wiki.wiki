@@ -19,6 +19,8 @@ Each of the sub-components of the DCP also is associated with charter which desi
 Each component is usually associated with a color though the HCA as a whole is moving towards not using the colors to discuss the component.
 
 * [Data Storage System (sometimes known as Blue Box)](https://github.com/HumanCellAtlas/data-store/wiki)
-  * Recent (2019) DSS Architecture [Presentation ](https://docs.google.com/presentation/d/1goMV-1Ux1zuC0fvmvwByLc_pkyg9XtebmW69ANu5J74/edit#slide=id.p)
+  * Recent (May 2019) DSS Architecture [Presentation](https://docs.google.com/presentation/d/1goMV-1Ux1zuC0fvmvwByLc_pkyg9XtebmW69ANu5J74/edit#slide=id.p)
 * [Upload Service (sometimes known as Purple Box)](https://github.com/HumanCellAtlas/upload-service/blob/master/README.md)
 * [Matrix Service](https://github.com/HumanCellAtlas/matrix-service)
+* Ingestion Service (sometimes known as Purple Box)
+  * Recent (May 2019) Ingest Architecture [Presentation](https://docs.google.com/presentation/d/1AG9Bh4_IZVapU4lw8mCnWYtxqXH325qqLPQJZLF1s9A/edit#slide=id.p)
