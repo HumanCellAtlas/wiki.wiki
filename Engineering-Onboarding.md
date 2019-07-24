@@ -106,6 +106,7 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 
 ## Secrets Management
 * Best practice is to store secrets in [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
+* Enable git-secrets to ensure that you don't accidentally commit secrets to code
 
 ## Permissions
 * Enable two factor authentication on your Github account
