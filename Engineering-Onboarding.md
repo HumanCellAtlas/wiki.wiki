@@ -23,6 +23,7 @@ Major systems and their repositories are listed in the following subsections by 
 Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit) to see an overview DCP's architecture.
 
 ## Ingest
+
 * [ingest-staging-manager](https://github.com/HumanCellAtlas/ingest-staging-manager): Interaction between upload and ingest
 * [ingest-validator](https://github.com/HumanCellAtlas/ingest-validator): Interaction between upload and ingest
 * [ingest-exporter](https://github.com/HumanCellAtlas/ingest-exporter): Interaction between ingest and the data store
@@ -31,12 +32,15 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 * [metadata-schema](https://github.com/HumanCellAtlas/metadata-schema): Metadata schema
 
 ## Upload
+
 * [upload-service](https://github.com/HumanCellAtlas/upload-service): runs validation jobs on uploaded data and stores it in the data store
 
 ## Data Store
+
 * [data-store](https://github.com/HumanCellAtlas/data-store): Storage and replication of data and metadata; query for metadata
 
 ## Analysis
+
 * [lira](https://github.com/HumanCellAtlas/lira): Listens to storage service notifications and submits workflows to the Cromwell execution engine
 * [falcon](https://github.com/HumanCellAtlas/falcon): Manages queued workflows in the Cromwell and launches them.
 * [skylab](https://github.com/HumanCellAtlas/skylab): Analysis pipelines
@@ -53,10 +57,12 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 * [hca-infra](https://github.com/HumanCellAtlas/dcp-infra) - Cloud user management
 
 ## Tools
+
 * [dcp-cli](https://github.com/HumanCellAtlas/dcp-cli)
 # Development practices
 
 ## Context
+
 * Read the [DCP Glossary](https://docs.google.com/document/d/1DmSoUxfblKMZTb7fkI7mQ0a4dHHXpTTNJ4Ho7Fm9hDY/edit#heading=h.3h18f3unlez7) to be familiarized with common terms.
 * Check out the [DCP organizational website](https://sites.google.com/broadinstitute.org/hca-dcp-org/home) for an organization of important documents and information.
 
@@ -70,6 +76,7 @@ Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXV
 ## Observability
 
 ### Log indexing
+
 To enable you to quickly search through application logs and debug issues, we maintain 30 days of log data in an ElasticSearch cluster.
 
 Logging clusters are divided by environment boundaries.
@@ -78,6 +85,7 @@ Logging clusters are divided by environment boundaries.
 * https://logs.dev.data.humancellatlas.org/_plugin/kibana - logs in the prod account, covers the prod DCP deployment
 
 ### Metrics
+
 The components in DCP generate metrics from heterogeneous metrics systems some of which are listed below.
 
 * ElasticSearch Clusters
@@ -98,22 +106,26 @@ For more on operations and processes refer to the [DCP Operations and Processes]
 # Infosec
 
 * The living [HCA InfoSec training presentation](https://docs.google.com/presentation/d/1RwPSSVNh3uGw5yWl6BDDZiH17V1ov7IHmGv0B0GgM4s/edit)
-* Use https://github.com/awslabs/git-secrets when making commits.
+* Install and configure [git-secrets](https://github.com/awslabs/git-secrets) to prevent accidental commits of sensitive information into repositories.
 
 ## Developing defensively
+
 * PagerDuty's [InfoSec training presentation](https://sudo.pagerduty.com/for_engineers/) contains a good introduction to common exploits and strategies to defend against them
 * The [OWASP Top10](https://www.owasp.org/index.php/Top_10-2017_Top_10) goes into more detail on these vulnerabilities
 
 ## Secrets Management
+
 * Best practice is to store secrets in [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/)
-* Enable git-secrets to ensure that you don't accidentally commit secrets to code
+* Enable [git-secrets](https://github.com/awslabs/git-secrets) to ensure that you don't accidentally commit secrets to code
 
 ## Permissions
+
 * Enable two factor authentication on your Github account
 
 # AWS
 
 ## Reading and learning checklist
+
 * [Lambda](https://aws.amazon.com/lambda/) documentation; pay special attention to the [best practices](https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html) and [gotchas](https://theburningmonk.com/2018/01/im-afraid-youre-thinking-about-aws-lambda-cold-starts-all-wrong/)
 * [Step Functions](https://aws.amazon.com/step-functions/) documentation
 * Familiarize yourself with the [Cost Explorer](https://console.aws.amazon.com/cost-reports/home).
