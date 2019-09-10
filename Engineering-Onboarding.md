@@ -20,6 +20,8 @@ Subscribe to [this .ical link](https://calendar.google.com/calendar/ical/broadin
 
 Major systems and their repositories are listed in the following subsections by functional area.
 
+Run through the [self-led DCP tutorial](https://github.com/HumanCellAtlas/dcp/blob/master/DCP_Tutorial.md).
+
 Read the [DCP Overview](https://docs.google.com/document/d/1gufaG-aRI0Zp98W5ztXVQknDFo1TBalBcyP1eG7JWig/edit) to see an overview DCP's architecture.
 
 ## Ingest
